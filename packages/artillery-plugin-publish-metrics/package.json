@@ -43,7 +43,7 @@
     "uuid": "^11.1.1"
   },
   "devDependencies": {
-    "shelljs": "^0.8.4",
+    "shelljs": "^0.10.0",
     "zx": "^8.1.4"
   }
 }
