@@ -176,7 +176,7 @@
     "ora": "^9.4.1",
     "playwright": "1.65.2",
     "prom-client": "^14.2.0",
-    "protobufjs": "^7.6.6",
+    "protobufjs": "^8.8.1",
     "rc": "^1.2.8",
     "semver": "^7.7.3",
     "socket.io-client": "^4.8.3",
